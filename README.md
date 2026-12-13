@@ -1,5 +1,8 @@
 # Stack Local de Inteligencia Artificial (Page Assist + MCP + Kiwix + YaCy)
 
+Este repositorio ha sido archivado porque ha sido reemplazado por el proyecto KASAII.
+
+
 Este repositorio contiene un conjunto de scripts en Bash para desplegar un entorno de IA totalmente privado y local en Debian/Ubuntu.
 
 ## Componentes del Stack
